@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bucket List &amp; Scrapbook — How-to Guide</title>
+<meta name="description" content="A picture-by-picture guide to Bucket List & Scrapbook: adding dreams, to-dos, completing, memories, the map, the scrapbook, shared lists and backups.">
+<style>
+  :root { --clay: #b5543b; --ink: #2b2620; --muted: #8a7f6f; --paper: #faf6ef; --card: #fffdf9; --line: #ece4d6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: var(--paper); color: var(--ink); line-height: 1.6; }
+  main { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
+  a { color: var(--clay); }
+  .back { font-size: 0.9rem; text-decoration: none; }
+  h1 { font-size: 2.2rem; margin: 0.6rem 0 0.25rem; }
+  .tagline { color: var(--muted); margin-top: 0; max-width: 620px; }
+  nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 24px; margin: 32px 0 8px; }
+  nav.toc h2 { margin: 0 0 8px; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--clay); }
+  nav.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 32px; }
+  nav.toc li { break-inside: avoid; }
+  section { padding-top: 56px; }
+  section > h2 { font-size: 1.6rem; margin: 0 0 4px; }
+  section > .kicker { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--clay); margin: 0; }
+  .step { display: grid; grid-template-columns: 1fr 280px; gap: 32px; align-items: start; margin-top: 24px; }
+  .step.flip { grid-template-columns: 280px 1fr; }
+  .step.flip .text { order: 2; }
+  .shots { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 24px; }
+  .shots figure { width: 240px; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 28px; border: 6px solid #1f1b17; box-shadow: 0 14px 36px rgba(60, 40, 20, 0.18); background: #1f1b17; }
+  figcaption { font-size: 0.85rem; color: var(--muted); text-align: center; margin-top: 10px; }
+  .text h3 { font-size: 1.15rem; margin: 0 0 6px; }
+  .text ol, .text ul { padding-left: 1.2rem; }
+  .text li { margin-bottom: 6px; }
+  .tip { background: #f3e9dc; border-left: 4px solid var(--clay); border-radius: 8px; padding: 10px 14px; font-size: 0.95rem; margin: 14px 0; }
+  .pro { display: inline-block; font-family: -apple-system, system-ui, sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; color: #fff; background: var(--clay); border-radius: 6px; padding: 1px 6px; vertical-align: 2px; }
+  kbd { font-family: -apple-system, system-ui, sans-serif; font-size: 0.85em; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 16px; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: normal; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
+  footer { margin-top: 5rem; font-size: 0.85rem; color: var(--muted); }
+  @media (max-width: 720px) {
+    .step, .step.flip { grid-template-columns: 1fr; }
+    .step.flip .text { order: 0; }
+    .step figure { max-width: 280px; margin: 0 auto; }
+    nav.toc ol { columns: 1; }
+    .shots figure { width: 46%; min-width: 150px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Support</a>
+  <h1>How to use Bucket List &amp; Scrapbook</h1>
+  <p class="tagline">A picture-by-picture walk through the app, from your first dream to the scrapbook page you make when it comes true.</p>
+
+  <nav class="toc">
+    <h2>In this guide</h2>
+    <ol>
+      <li><a href="#start">Getting started</a></li>
+      <li><a href="#list">Your bucket list</a></li>
+      <li><a href="#add">Add a dream</a></li>
+      <li><a href="#detail">Plan it with to-dos</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#complete">Mark a dream complete</a></li>
+      <li><a href="#completed">Completed and memories</a></li>
+      <li><a href="#map">The map</a></li>
+      <li><a href="#scrapbook">The scrapbook</a></li>
+      <li><a href="#progress">Progress and the widget</a></li>
+      <li><a href="#shared">Shared lists</a></li>
+      <li><a href="#backup">Back up and move your list</a></li>
+      <li><a href="#pro">Free vs. Pro</a></li>
+      <li><a href="#help">Still stuck?</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="start">
+    <p class="kicker">Step 1</p>
+    <h2>Getting started</h2>
+    <div class="step">
+      <div class="text">
+        <p>The first time you open the app, a short welcome walks you through what it does. Tap <kbd>Continue</kbd> to go through it, or <kbd>Skip for now</kbd> to go straight to your list.</p>
+        <p>Along the way you can enter your birthday. It's only used for the <a href="#progress">Time Remaining</a> countdown and widget, and it never leaves your device.</p>
+        <div class="tip">Your list syncs across your iPhone, iPad and Mac through your own iCloud account. Nothing goes to us.</div>
+      </div>
+      <figure><img src="images/guide/00-onboarding.jpg" alt="The welcome screen: 'A list for a life well lived' with a Continue button" loading="lazy" width="900" height="1957"><figcaption>The welcome screen</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="list">
+    <p class="kicker">Step 2</p>
+    <h2>Your bucket list</h2>
+    <div class="step flip">
+      <div class="text">
+        <p>The <strong>Bucket List</strong> tab is home. Dreams are grouped by category, with the most important ones first. Dreams that have a photo get a large card.</p>
+        <ul>
+          <li><strong>Private / Shared</strong> switches between your own list and lists you share with other people (<a href="#shared">see Shared lists</a>).</li>
+          <li><strong>All / Active / Done</strong> filters by status. <strong>Category</strong> narrows the list to one category.</li>
+          <li><strong>+</strong> (top right) adds a dream or starts a shared list.</li>
+          <li><strong>⇅</strong> (top left) opens Export, Import, Manage Categories and Shared Lists.</li>
+        </ul>
+        <p>Tap any dream to open it.</p>
+      </div>
+      <figure><img src="images/guide/01-list.jpg" alt="The Bucket List tab with a large photo card for 'Dive the Great Barrier Reef'" loading="lazy" width="900" height="1957"><figcaption>The Bucket List tab</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="add">
+    <p class="kicker">Step 3</p>
+    <h2>Add a dream</h2>
+    <div class="step">
+      <div class="text">
+        <ol>
+          <li>Tap <strong>+</strong>, then <strong>New dream</strong>.</li>
+          <li>Give it a <strong>Title</strong>. Everything else is optional.</li>
+          <li>Add a <strong>Location</strong> if it happens somewhere. The dream then appears on the <a href="#map">map</a>.</li>
+          <li>Pick a <strong>Category</strong> and a <strong>Priority</strong> (one to three stars).</li>
+          <li>Turn on <strong>Set a target date</strong> to give yourself a deadline.</li>
+          <li>Use the <strong>Availability Window</strong> for things that only happen at certain times, like a festival or a season.</li>
+          <li>Add <strong>Notes</strong>, to-dos and <strong>Photos</strong> further down, then tap <strong>Add</strong>.</li>
+        </ol>
+        <div class="tip">You can change all of this later. Open the dream and tap <strong>Edit</strong>.</div>
+      </div>
+      <figure><img src="images/guide/02-add.jpg" alt="The New Item form with Title, Location, Category, Priority, Target Date and Availability Window" loading="lazy" width="900" height="1957"><figcaption>The New Item form</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="detail">
+    <p class="kicker">Step 4</p>
+    <h2>Plan it with to-dos</h2>
+    <div class="step flip">
+      <div class="text">
+        <p>Opening a dream shows everything about it: priority, target date, location, a map pin, your notes and its <strong>to-do list</strong>.</p>
+        <ul>
+          <li>Big dreams are easier in small steps. Tap <strong>Add a to-do</strong> and list them (for example "Book the refugios" or "Break in the boots").</li>
+          <li>Tick each to-do as you finish it. The row on your list shows your progress, such as <em>2/4</em>.</li>
+          <li><strong>Move pin</strong> corrects where the dream sits on the map.</li>
+        </ul>
+        <div class="tip">A dream with unticked to-dos can't be marked complete. Finish the list first, or delete the to-dos you no longer need.</div>
+      </div>
+      <figure><img src="images/guide/04-detail.jpg" alt="Detail screen for 'Hike the W Trek in Patagonia' showing priority, target date, location and the map" loading="lazy" width="900" height="1957"><figcaption>A dream's detail screen</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="categories">
+    <p class="kicker">Step 5</p>
+    <h2>Categories</h2>
+    <div class="step">
+      <div class="text">
+        <p>Nine categories are built in: Travel, Adventure, Life Goals, Career, Learning, Fitness, Creative, Relationships and Experiences.</p>
+        <p>To make your own, tap <strong>⇅ → Manage Categories</strong> and add one under <strong>Your categories</strong>, with its own name, icon and colour. <span class="pro">PRO</span></p>
+        <p>Built-in categories can't be renamed or deleted. Your own can be renamed, reordered and deleted.</p>
+      </div>
+      <figure><img src="images/guide/03-categories.jpg" alt="Manage Categories listing the built-in categories and a custom 'Food' category" loading="lazy" width="900" height="1957"><figcaption>Manage Categories</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="complete">
+    <p class="kicker">Step 6</p>
+    <h2>Mark a dream complete</h2>
+    <div class="step flip">
+      <div class="text">
+        <ol>
+          <li>Open the dream and tap <strong>Mark as Complete</strong>.</li>
+          <li>The celebration screen appears. From here you can:
+            <ul>
+              <li><strong>Make a scrapbook page</strong>, to lay out your photos while the memory is fresh.</li>
+              <li><strong>Share this moment</strong>, to make a story-sized card for Messages or Instagram. <span class="pro">PRO</span></li>
+              <li><strong>Maybe later</strong>, to come back to it another time.</li>
+            </ul>
+          </li>
+        </ol>
+        <div class="tip">Tapped it by mistake? Use <strong>Undo</strong> at the top left, or open the dream later and choose <strong>Mark as not completed</strong>.</div>
+      </div>
+      <figure><img src="images/guide/08-celebration.jpg" alt="Celebration screen: 'You did it — Kyoto temples in spring' with Make a scrapbook page and Share this moment buttons" loading="lazy" width="900" height="1957"><figcaption>The celebration screen</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section id="completed">
+    <p class="kicker">Step 7</p>
+    <h2>Completed and memories</h2>
+    <div class="step">
+      <div class="text">
+        <p>The <strong>Completed</strong> tab is a timeline of everything you've done, grouped by year.</p>
+        <ul>
+          <li><strong>On this day</strong> appears at the top on the anniversary of a completed dream. Tap <strong>Play</strong> to watch it again.</li>
+          <li>The share button at the top right exports your timeline as a PDF. <span class="pro">PRO</span></li>
+          <li><strong>Timeline / Map</strong> at the top switches to <a href="#map">the map</a>.</li>
+        </ul>
+      </div>
+      <figure><img src="images/guide/10-completed.jpg" alt="Completed timeline with an 'On this day' card for 'See the northern lights' above the 2026 dreams" loading="lazy" width="900" height="1957"><figcaption>The Completed timeline</figcaption></figure>
+    </div>
+
+    <div class="step flip">
+      <div class="text">
+        <h3>Replay a memory</h3>
+        <p>A memory is a short full-screen slideshow of a dream's photos with music. Start one from <strong>On this day</strong>, or open a completed dream and tap <strong>Replay this day</strong>.</p>
+        <p>Tap <strong>✕</strong> to close it, or the speaker button to mute.</p>
+        <p>After your first replay, the app asks whether you'd like a <strong>nudge on anniversaries</strong>. If you turn it on, you get a notification only on days you completed something.</p>
+      </div>
+      <div class="shots" style="margin-top:0">
+        <figure><img src="images/guide/09-completed-detail.jpg" alt="Completed dream 'Kyoto temples in spring' with a Replay this day row" loading="lazy" width="900" height="1957"><figcaption>Replay this day</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="shots">
+      <figure><img src="images/guide/11-memory.jpg" alt="The memory player showing the northern lights full screen" loading="lazy" width="900" height="1957"><figcaption>The memory player</figcaption></figure>
+      <figure><img src="images/guide/16-reminders.jpg" alt="'Want a nudge on anniversaries?' sheet with Turn on reminders and Not now" loading="lazy" width="900" height="1957"><figcaption>Anniversary reminders</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="map">
+    <p class="kicker">Step 8</p>
+    <h2>The map</h2>
+    <div class="step flip">
+      <div class="text">
+        <p>On the <strong>Completed</strong> tab, switch to <strong>Map</strong> to see <em>where you've been</em>. Filled pins are places you've visited and hollow pins are dreams you've planned.</p>
+        <ul>
+          <li><strong>World / Region / Trip</strong> zooms between the whole globe, one area and a single trip.</li>
+          <li>Swipe the cards along the bottom to travel from place to place.</li>
+          <li>Dreams get a pin from the location you type, or from the photos you add. If a dream isn't on the map yet, open it and tap <strong>Move pin</strong>.</li>
+        </ul>
+      </div>
+      <figure><img src="images/guide/12-map.jpg" alt="Map of visited and planned dreams with cards for Big Sur and Kyoto along the bottom" loading="lazy" width="900" height="1957"><figcaption>Where you've been</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section id="scrapbook">
+    <p class="kicker">Step 9</p>
+    <h2>The scrapbook</h2>
+    <div class="step">
+      <div class="text">
+        <p>The <strong>Scrapbook</strong> tab has one page for every completed dream that has photos. Tap a polaroid to open its page.</p>
+        <h3>Decorate a page <span class="pro">PRO</span></h3>
+        <ul>
+          <li><strong>Drag</strong> a photo or sticker to move it.</li>
+          <li><strong>Pinch</strong> to make it bigger or smaller.</li>
+          <li>Tap a photo to add a <strong>caption</strong>, or to bring it to the front or send it to the back.</li>
+          <li><strong>Background</strong> offers paper textures (Cork, Linen, Wood, Chalk, Pine and more) and solid colours.</li>
+          <li><strong>Stickers</strong> adds emoji you can place, rotate and resize.</li>
+        </ul>
+        <p>Your layout saves as you go. Tap <strong>‹</strong> when you're done.</p>
+      </div>
+      <figure><img src="images/guide/14-scrapbook.jpg" alt="Scrapbook tab with a grid of polaroid pages" loading="lazy" width="900" height="1957"><figcaption>The Scrapbook tab</figcaption></figure>
+    </div>
+    <div class="shots">
+      <figure style="width:300px"><img src="images/guide/15-editor.jpg" alt="Scrapbook page for 'Kyoto temples in spring' with three captioned polaroids and emoji stickers on a cork background" loading="lazy" width="900" height="1957"><figcaption>A finished page: polaroids, captions, stickers and a cork background</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section id="progress">
+    <p class="kicker">Step 10</p>
+    <h2>Progress and the widget</h2>
+    <div class="step flip">
+      <div class="text">
+        <p>The <strong>Progress</strong> tab shows how far you've come:</p>
+        <ul>
+          <li>a ring with the share of your dreams completed, plus totals;</li>
+          <li><strong>Streaks</strong> for weeks and months in a row where you completed something;</li>
+          <li><strong>badges</strong> you earn along the way;</li>
+          <li><strong>Time remaining</strong>, a gentle countdown of the weeks ahead (set your birthday to use it).</li>
+        </ul>
+        <h3>Home Screen widget</h3>
+        <p>Touch and hold your Home Screen, tap <strong>Edit → Add Widget</strong>, search for <strong>Bucket List</strong> and add <strong>Time Remaining</strong>. It shows the weeks still ahead of you and the dreams you've completed.</p>
+      </div>
+      <figure><img src="images/guide/13-progress.jpg" alt="Progress tab: 36% complete ring, 14 total, 9 active, 5 done, and streak cards" loading="lazy" width="900" height="1957"><figcaption>The Progress tab</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section id="shared">
+    <p class="kicker">Step 11</p>
+    <h2>Shared lists</h2>
+    <div class="step">
+      <div class="text">
+        <p>Plan dreams with a partner, family or friends. Everyone on a shared list can add dreams, tick off to-dos, add links and photos, and mark things done.</p>
+        <h3>Start a list <span class="pro">PRO</span></h3>
+        <ol>
+          <li>Tap <strong>+ → New shared list</strong> and give it a name.</li>
+          <li>Tap <strong>⋯</strong> next to the list's name, then <strong>Copy invite link</strong>. The first time, you'll be asked for <strong>Your name</strong>, which is what everyone else sees.</li>
+          <li>Send the link in Messages, WhatsApp or email.</li>
+        </ol>
+        <p>Your shared lists live under the <strong>Shared</strong> side of the Bucket List tab. Each dream shows who added it.</p>
+      </div>
+      <figure><img src="images/guide/05-shared.jpg" alt="Shared side of the Bucket List tab showing the 'Weekend crew' list with three dreams" loading="lazy" width="900" height="1957"><figcaption>A shared list</figcaption></figure>
+    </div>
+
+    <div class="step flip">
+      <div class="text">
+        <h3>Join a list (free)</h3>
+        <ol>
+          <li>Tap the invite link you were sent. It opens Bucket List and asks you to confirm.</li>
+          <li>If the link opened the iCloud website instead, copy it, then in the app tap <strong>⇅ → Shared Lists… → Join with invite link</strong>, tap <strong>Paste</strong> and tap <strong>Join</strong>.</li>
+        </ol>
+        <h3>Inside a shared dream</h3>
+        <p>Shared dreams have to-dos, <strong>Links</strong> (for example a booking page or a shared album) and photos from everyone on the list.</p>
+        <p>When someone marks a shared dream complete, everyone gets a private copy on their own Completed tab, photos included, ready for the scrapbook.</p>
+      </div>
+      <div class="shots" style="margin-top:0">
+        <figure><img src="images/guide/07-join.jpg" alt="Join a shared list sheet with a field for the invite link and a Paste button" loading="lazy" width="900" height="1957"><figcaption>Join with a link</figcaption></figure>
+      </div>
+    </div>
+    <div class="shots">
+      <figure style="width:300px"><img src="images/guide/06-shared-detail.jpg" alt="Shared dream 'Cabin weekend in the mountains' showing Added by you, target date, notes and a Trail ideas link" loading="lazy" width="900" height="1957"><figcaption>A shared dream with notes and a link</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section id="backup">
+    <p class="kicker">Step 12</p>
+    <h2>Back up and move your list</h2>
+    <div class="step">
+      <div class="text">
+        <p>iCloud keeps your devices in sync. A backup file you keep yourself is also a good idea:</p>
+        <ol>
+          <li>Tap <strong>⇅ → Export Data</strong>.</li>
+          <li>Tap <strong>Export All Data</strong> and save the file to Files, AirDrop it or email it to yourself. It includes every dream, photo and scrapbook layout.</li>
+        </ol>
+        <p>To restore, tap <strong>⇅ → Import Data → Import from File</strong> and pick the file. Dreams already in the app are skipped, so importing twice won't make duplicates.</p>
+        <div class="tip">JSON export is always free, even without Pro.</div>
+      </div>
+      <figure><img src="images/guide/17-data.jpg" alt="Data sheet with Export All Data and Import from File" loading="lazy" width="900" height="1957"><figcaption>Export and import</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 13 -->
+  <section id="pro">
+    <p class="kicker">Good to know</p>
+    <h2>Free vs. Pro</h2>
+    <p>Pro is a single one-time purchase. No subscription.</p>
+    <table>
+      <tr><th>Feature</th><th>Free</th><th>Pro</th></tr>
+      <tr><td>Dreams on your list</td><td>Up to 15</td><td>Unlimited</td></tr>
+      <tr><td>To-dos, photos, map, memories, progress, widget</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Scrapbook editor (arrange, stickers, backgrounds)</td><td>View only</td><td>✓</td></tr>
+      <tr><td>Custom categories</td><td>—</td><td>✓</td></tr>
+      <tr><td>Start a shared list</td><td>—</td><td>✓</td></tr>
+      <tr><td>Join a shared list</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Share cards and PDF export</td><td>—</td><td>✓</td></tr>
+      <tr><td>Back up / import (JSON)</td><td>✓</td><td>✓</td></tr>
+    </table>
+    <p>Got a new device? Open the upgrade screen and tap <strong>Restore Purchase</strong>.</p>
+  </section>
+
+  <!-- 14 -->
+  <section id="help">
+    <p class="kicker">Need a hand?</p>
+    <h2>Still stuck?</h2>
+    <p>Open an issue on the <a href="https://github.com/dion/bucketlist-support/issues">support tracker</a> and we'll get back to you. Screenshots help!</p>
+  </section>
+
+  <footer>© 2026 Bucket List &amp; Scrapbook · <a href="./">Support</a> · <a href="privacy.html">Privacy</a></footer>
+</main>
+</body>
+</html>
